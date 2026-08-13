@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LM5 - Ethics Application</title>
+<link href="assets/site.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="app-shell">
+<header class="hero">
+<p class="eyebrow">CFA Ethical and Professional Standards</p>
+<h1>Learning Module 5</h1>
+<p class="hero-copy">Ethics Application</p>
+<div class="hero-meta">
+<span class="pill">Multi-page study site</span>
+<span class="pill">Saved answers and progress</span>
+<span class="pill">Floating full view</span>
+</div>
+<div class="page-tools">
+<button class="small-btn" id="saveStatus" type="button">Auto-save on</button>
+<button class="small-btn" id="resetProgressBtn" type="button">Reset answers</button>
+<button class="small-btn" id="fullViewBtn" type="button">Full View</button>
+</div>
+</header>
+<div class="layout">
+<aside class="sidebar">
+<div class="sidebar-head">
+<h2>Book Navigation</h2>
+<button class="nav-toggle" id="navToggleBtn" type="button">Menu</button>
+</div>
+<ul class="nav-list">
+<li><a href="index.html">Overview</a></li>
+<li><a href="lm1.html">LM1 &middot; Ethics &amp; Trust</a></li>
+<li><a href="lm2.html">LM2 &middot; Code &amp; Standards</a></li>
+<li><a href="lm3-overview.html">LM3 &middot; Standards Overview</a></li>
+<li><ul class="nav-sub">
+<li><a href="lm3-standard-i.html">Standard I</a></li>
+<li><a href="lm3-standard-ii.html">Standard II</a></li>
+<li><a href="lm3-standard-iii.html">Standard III</a></li>
+<li><a href="lm3-standard-iv.html">Standard IV</a></li>
+<li><a href="lm3-standard-v.html">Standard V</a></li>
+<li><a href="lm3-standard-vi.html">Standard VI</a></li>
+<li><a href="lm3-standard-vii.html">Standard VII</a></li>
+<li><a href="lm3-practice.html">Practice questions</a></li>
+</ul></li>
+<li><a href="lm4.html">LM4 &middot; Intro to GIPS</a></li>
+<li><a href="lm5.html">LM5 &middot; Ethics Application</a></li>
+</ul>
+<div class="score-card">
+<div class="eyebrow">Page Progress</div>
+<div class="score-big" id="overallScore">0 / 0</div>
+<div class="section-progress" id="overallText">No questions answered yet.</div>
+<div class="meter"><div class="meter-fill" id="overallMeter"></div></div>
+</div>
+<div class="score-card">
+<div class="eyebrow">Section Progress</div>
+<ul class="mini-list" id="sectionStats"></ul>
+</div>
+</aside>
+<main class="main">
+<section class="section-card"><div class="eyebrow">Learning Module 5</div><h2>Ethics Application</h2><p class="prelude">LEARNING MODULE 5: Ethics Application
+=====================================</p></section>
+<section class="section-card"><div class="eyebrow">Examples</div><h2>Examples and Case Material</h2><p>No extracted examples for this page.</p></section>
+<section class="section-card"><div class="eyebrow">Practice</div><h2>Practice Questions</h2><p>No extracted practice questions for this page.</p></section>
+</main>
+</div>
+</div>
+<button class="full-view-toggle" id="floatingFullViewBtn" type="button">Full View</button>
+<a class="full-view-practice" href="#practice" id="fullViewPracticeBtn">Jump to Practice</a>
+<button class="full-view-exit" id="exitFullViewBtn" type="button">Exit Full View</button>
+<button class="scroll-top" id="scrollTopBtn" type="button" title="Back to top" aria-label="Back to top">&uarr;</button>
+<script src="assets/site.js"></script>
+<script>
+    initStudyPage({
+      pageKey: "lm5.html",
+      sectionTotals: [["practice", "Practice", 0]]
+    });
+  </script>
+</body>
+</html>
